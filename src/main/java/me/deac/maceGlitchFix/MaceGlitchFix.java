@@ -57,8 +57,11 @@ public final class MaceGlitchFix extends JavaPlugin implements Listener {
 
                 Block block = placeEvent.getBlock();
                 if (block.getType() != Material.BEDROCK) return;
-                placeEvent.getPlayer().sendBlockChange(block.getLocation().subtract(0, 2, 0), Bukkit.createBlockData(Material.AIR));
-                getLogger().info("Sent change for player" + placeEvent.getPlayer().name() + " at " + block.getLocation());
+                placeEvent.setCancelled(true);
+                Bukkit.getScheduler().runTaskLater(this, () -> {
+                    placeEvent.getPlayer().sendBlockChange(block.getLocation().subtract(0,1,0), Bukkit.createBlockData(Material.AIR));
+                    getLogger().info("Sent change for player " + placeEvent.getPlayer().getName() + " at " + block.getLocation());
+                }, 1L);
             },
             this
         );

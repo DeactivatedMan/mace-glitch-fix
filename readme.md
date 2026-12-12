@@ -17,4 +17,4 @@ The moment that a player tries to damage anything with this exploit, it will be 
 `developer-mode` - Testing ONLY, read below
 
 ## Testing
-For testing purposes, I have left in a `developer-mode` toggle, which will make these ghost blocks easier for admins to replicate as this method doesn't require precise timing. All you have to do is place a piece of bedrock, and the block two down will become a ghost block provided that it was a solid block. Only leave this on for testing.
+For testing purposes, I have left in a `developer-mode` toggle, which will make these ghost blocks easier for admins to replicate as this method doesn't require precise timing. All you have to do is place bedrock and the block under it will become a ghost block. Only leave this on for testing.
